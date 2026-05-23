@@ -1,0 +1,5 @@
+# Use Python 3.10, 3.11, or 3.12 (Chroma does not support 3.14 yet)
+chromadb>=0.4.0
+pypdf>=4.0.0
+google-generativeai>=0.8.0
+python-dotenv>=1.0.0
